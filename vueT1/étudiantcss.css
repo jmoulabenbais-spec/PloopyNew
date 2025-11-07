@@ -1,0 +1,153 @@
+* {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: rgb(233, 233, 233);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 5px 20px;
+    background-color: rgb(181, 216, 245);
+}
+
+.logo {
+    height: 70px;
+    width: auto;
+    border-radius: 20px;
+}
+
+.logo-section {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+nav {
+    margin-left: auto;
+    display: flex;
+    padding-right: 5%;
+    gap: 12px;
+
+}
+
+
+nav a {
+    text-decoration: none;
+    color: #222;
+    font-weight: 600;
+    font-size: 16px;
+    padding: 6px 30px;
+    border-radius: 4px;
+
+}
+
+.activ {
+    background: rgba(30, 47, 83, 0.114);
+
+    color: #3b4db2;
+}
+
+nav a:hover {
+    background: rgba(112, 112, 112, 0.114);
+
+    color: #3b4db2;
+
+}
+
+a {
+
+    position: relative;
+}
+
+a::before {
+    content: ' ';
+    top: 0;
+    left: 50%;
+    position: absolute;
+    height: 5px;
+    background-color: rgb(0, 0, 0);
+    width: 0px;
+    /*كي يقلع يكون مايبانش*/
+    transform: translateX(-50%);
+    transition: all 0.3s ease-in-out;
+}
+
+h1 {
+    margin-left: 20PX;
+}
+
+main {
+    flex: 1;
+}
+
+footer {
+    background-color: #000;
+    color: #fff;
+    padding: 75px 0px;
+    text-align: center;
+
+}
+
+.intro {
+    padding: 14PX;
+
+    text-align: center;
+    margin-left: 15%;
+    margin-right: 15%;
+    border-radius: 10PX;
+    border: 1px solid #000;
+    background-color: rgb(196, 227, 240);
+}
+
+button {
+    margin-left: auto;
+    width: 24%;
+}
+
+#search {
+    margin-top: 20px;
+    margin-left: 30%;
+    width: 40%;
+    padding: 4px;
+
+    border-radius: 8px;
+    border: none;
+}
+
+.ser {
+    width: 100%;
+    padding: 8px;
+    border: #000 2px solid;
+    border-radius: 8px;
+}
+
+.back-button {
+    margin-left: 10px;
+    background-color: rgba(69, 215, 255, 0.58);
+    color: #fff;
+    padding: 4px 15px;
+    border-radius: 5px;
+    font-size: 25px;
+    border: rgb(113, 101, 202) 2px solid;
+}
+
+#tit h2 {
+    color: rgb(113, 101, 202);
+    text-align: center;
+    font-size: 40Px;
+    text-shadow: #000 1px 1px 3px;
+}

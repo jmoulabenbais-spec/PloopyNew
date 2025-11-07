@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="vuecss.css">
+    <title>Plate Form Vue.js</title>
+</head>
+
+<body>
+
+    <header id="main-header">
+        <section class="logo-section">
+            <img src="photo_2025-11-04_20-28-15.jpg" alt="Logo" class="logo">
+            <h1>{{siteTitle}}</h1>
+        </section>
+
+        <nav class="nav-links">
+            <a class="activ" href="#">Home</a>
+            <a href="étudiant.html">Lessons</a>
+            <a href="#">Favorites</a>
+        </nav>
+    </header>
+    <br><br>
+
+    <main>
+        <section id="introduction" class="intro">
+            <h2>{{ message1 }}</h2>
+            <br>
+            <br>
+            <p>{{description}}</p>
+
+        </section>
+        <br>
+        <br>
+
+        <section id="butt" class="intro">
+            <h2>{{message2}}</h2>
+            <br>
+            <div class="buttons">
+                <button class="bt" @click="goToStudent">étudiant</button>
+                <button class="bt" @click="goToTeacher">enseignant</button>
+            </div>
+           
+        </section>
+    </main>
+    <br>
+    <br>
+
+    <footer>
+        <p>© 2025 Platform</p>
+    </footer>
+
+    <script src="https://unpkg.com/vue@3"></script>
+    <script src="vuejs.js"></script>
+</body>
+
+</html>

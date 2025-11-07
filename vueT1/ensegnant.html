@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="ensegnantcss.css">
+    <title>ensegnant</title>
+</head>
+
+<body>
+    <header id="header">
+        <section class="logo-section">
+            <img src="photo_2025-11-04_20-28-15.jpg" alt="Logo" class="logo">
+            <h1>{{siteTitle}}</h1>
+        </section>
+
+        <nav class="nav-links">
+            <a href="vuehtml.html">Home</a>
+            <a class="activ" href="#">Lessons</a>
+            <a href="#">Favorites</a>
+        </nav>
+    </header>
+
+
+
+
+    <!-- <h1> Student Lessons</h1> -->
+
+
+    <br>
+    <main>
+
+        <div id="tit">
+            <div>
+                <buutton class="back-button" @click="goBack"> 🔙</button>
+            </div>
+
+            <div>
+                <h2>{{titetud}}</h2>
+            </div>
+
+
+        </div>
+
+
+
+
+        <div id="search">
+            <input type="text" v-model="searchQuery" placeholder="🔍 Search for a lesson..." class="ser" />
+        </div>
+
+        <div id="aj">
+            <button class="ajouter" @click="ajouta">+</button>
+        </div>
+
+
+        <div id="lesson-list">
+        <details v-if="lesson">
+            <summary>{{lesson.title}}</summary>
+            <abbr> <span>Ensegnant :</span>{{lesson.teacher}}</abbr>
+            <br>
+            <abbr><span>Descreption :</span>{{lesson.desc}}</abbr>
+            <br>
+            <abbr><span>pdf :</span>{{lesson.pdf}}</abbr>
+        </details>
+        <p v-else></p>
+</div>
+
+    </main>
+
+
+
+    <script src="https://unpkg.com/vue@3"></script>
+    <script src="ensegnantjs.js"></script>
+</body>
+
+</html>
